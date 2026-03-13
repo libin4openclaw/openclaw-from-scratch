@@ -1,12 +1,12 @@
-# 从零开始答OpenClaw 🚀
+# 从零开始搭建OpenClaw私人助理 🚀
 
 > 🔥 **新用户首月仅需18.8元！** 9.9元云服务器 + 8.9元CodePlan Lite，20分钟拥有7×24小时专属AI员工！
 
-[![GitHub stars](https://img.shields.io/github/stars/libin4openclaw/从零开始答openclaw?style=social)](https://github.com/libin4openclaw/从零开始答openclaw/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/libin4openclaw/从零开始答openclaw?style=social)](https://github.com/libin4openclaw/从零开始答openclaw/network/members)
-[![GitHub license](https://img.shields.io/github/license/libin4openclaw/从零开始答openclaw)](https://github.com/libin4openclaw/从零开始答openclaw/blob/main/LICENSE)
-![GitHub last commit](https://img.shields.io/github/last-commit/libin4openclaw/从零开始答openclaw)
-![GitHub repo size](https://img.shields.io/github/repo-size/libin4openclaw/从零开始答openclaw)
+[![GitHub stars](https://img.shields.io/github/stars/libin4openclaw/openclaw-from-scratch?style=social)](https://github.com/libin4openclaw/openclaw-from-scratch/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/libin4openclaw/openclaw-from-scratch?style=social)](https://github.com/libin4openclaw/openclaw-from-scratch/network/members)
+[![GitHub license](https://img.shields.io/github/license/libin4openclaw/openclaw-from-scratch)](https://github.com/libin4openclaw/openclaw-from-scratch/blob/main/LICENSE)
+![GitHub last commit](https://img.shields.io/github/last-commit/libin4openclaw/openclaw-from-scratch)
+![GitHub repo size](https://img.shields.io/github/repo-size/libin4openclaw/openclaw-from-scratch)
 
 ---
 
